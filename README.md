@@ -243,7 +243,10 @@ Measures end-to-end financial conversion from **$43.56M gross exposure** down to
     │   └── 03_alert_operations_sla.png
     ├── powerbi/
     │   └── fraud_aml_monitoring.pbix
+    ├── schema/
+    │   └── star_schema.sql
     ├── data/
+    │   └── SCHEMA.md
     └── README.md
 
 ---
