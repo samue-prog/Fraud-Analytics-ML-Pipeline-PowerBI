@@ -242,8 +242,8 @@ Measures end-to-end financial conversion from **$43.56M gross exposure** down to
     │   ├── 02_aml_compliance_reporting.png
     │   └── 03_alert_operations_sla.png
     ├── powerbi/
-    │   └── fraud_aml_monitoring.pbix          # Power BI Desktop workbook (or .pbip project folder)
-    ├── data/                                  # Star schema CSV tables used by Power BI
+    │   └── fraud_aml_monitoring.pbix
+    ├── data/
     └── README.md
 
 ---
@@ -252,7 +252,7 @@ Measures end-to-end financial conversion from **$43.56M gross exposure** down to
 
 1. Clone or download this repository.
 2. Open `powerbi/fraud_aml_monitoring.pbix` in **Power BI Desktop**.
-3. If prompted for data sources, update the folder path via **Transform data -> Data source settings** to point to your local `data/` directory and click **Refresh**.
+3. Update the data source path via **Transform data -> Data source settings** to point to your local `data/` directory and click **Refresh**.
 
 ---
 
